@@ -1,7 +1,7 @@
 # OE-NetSwitch
 ***Bu Uygulama Bağlantı Sorunu Olan Oyun, Uygulama yada İnternet Siteleri İçin Olası Yasaklama yada Sorun Varsa Çözüm Sunabilir.***
 
-1- Öncelikle Bu Uygulamanın ve Yöntemin Çalışması İçin Bir Adet USB Adaptörlü WiFi Alıcısı yada Telefon ve USB Kablosu Lazım.
+1- Öncelikle Bu Uygulamanın ve Yöntemin Çalışması İçin Bir Adet USB Adaptörlü WiFi Alıcısı yada Telefon ve USB Kablosu Lazım 
 yada Bluetooth'da Olabilir. Bunun İçin de USB Adabtörlü Bluetooth Lazım. Bu Adımdaki Gereksinimleri Karşıladıysanız Devam Edebiliriz.
 
 2- Öncelikle Etrafınızdaki Herhangi Bir WiFi ye Bağlanın. Daha Önce Bağlandığınız Varsa Tarattığınızda Program Otomatik Bulacak ve Bağlanacaktır.
